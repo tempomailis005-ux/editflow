@@ -25,6 +25,14 @@
       "color": "#E17055",
       "accessCode": "naveeninsta*",
       "phone": "+91 78269 60746"
+    },
+    {
+      "id": 5,
+      "name": "tech ghost tamil",
+      "phone": "+91 81899 41170",
+      "advance": 10000,
+      "color": "#6C5CE7",
+      "accessCode": "tgtyt"
     }
   ],
   "projects": [
@@ -38,6 +46,17 @@
       "charge": 0,
       "status": "upcoming",
       "createdAt": "2026-08-01T07:43:42.854Z"
+    },
+    {
+      "id": 109,
+      "clientId": 5,
+      "title": "youtube full video",
+      "description": "long format infographic edit",
+      "receivedDate": "2026-11-27",
+      "deadline": "2026-11-29",
+      "charge": 800,
+      "status": "inprogress",
+      "createdAt": "2026-11-30T11:34:27.611Z"
     },
     {
       "id": 108,
@@ -2213,8 +2232,16 @@
       "clientId": 4,
       "amount": 400,
       "date": "2026-11-06T17:07:03.901Z"
+    },
+    {
+      "type": "credit",
+      "title": "Advance payment received",
+      "client": "tech ghost tamil",
+      "clientId": 5,
+      "amount": 10000,
+      "date": "2026-11-30T11:33:25.163Z"
     }
   ],
-  "nextClientId": 5,
-  "nextProjectId": 109
+  "nextClientId": 6,
+  "nextProjectId": 110
 }
