@@ -48,6 +48,17 @@
       "createdAt": "2026-08-01T07:43:42.854Z"
     },
     {
+      "id": 110,
+      "clientId": 5,
+      "title": "greenline issue",
+      "description": "long format video infographic editing",
+      "receivedDate": "2026-11-30",
+      "deadline": "2026-12-02",
+      "charge": 800,
+      "status": "completed",
+      "createdAt": "2026-12-02T10:58:00.618Z"
+    },
+    {
       "id": 109,
       "clientId": 5,
       "title": "youtube full video",
@@ -2248,8 +2259,16 @@
       "clientId": 5,
       "amount": 800,
       "date": "2026-11-30T11:35:43.763Z"
+    },
+    {
+      "type": "debit",
+      "title": "Completed: greenline issue",
+      "client": "tech ghost tamil",
+      "clientId": 5,
+      "amount": 800,
+      "date": "2026-12-02T10:58:00.618Z"
     }
   ],
   "nextClientId": 6,
-  "nextProjectId": 110
+  "nextProjectId": 111
 }
