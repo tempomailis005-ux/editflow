@@ -48,6 +48,28 @@
       "createdAt": "2026-08-01T07:43:42.854Z"
     },
     {
+      "id": 114,
+      "clientId": 4,
+      "title": "perfume video correction",
+      "description": "minor correction",
+      "receivedDate": "2026-12-16",
+      "deadline": "2026-12-17",
+      "charge": 100,
+      "status": "completed",
+      "createdAt": "2026-12-18T12:50:46.890Z"
+    },
+    {
+      "id": 113,
+      "clientId": 4,
+      "title": "gold cart new video",
+      "description": "infographic editing",
+      "receivedDate": "2026-12-15",
+      "deadline": "2026-12-18",
+      "charge": 350,
+      "status": "completed",
+      "createdAt": "2026-12-18T12:50:05.266Z"
+    },
+    {
       "id": 112,
       "clientId": 5,
       "title": "₹18K முதல் ₹45K வரை! இந்த 8 MOBILES எல்லாம் ABSOLUTE BEAST!",
@@ -2305,8 +2327,24 @@
       "clientId": 5,
       "amount": 900,
       "date": "2026-12-18T12:48:31.274Z"
+    },
+    {
+      "type": "debit",
+      "title": "Completed: gold cart new video",
+      "client": "Naveen bro",
+      "clientId": 4,
+      "amount": 350,
+      "date": "2026-12-18T12:50:05.266Z"
+    },
+    {
+      "type": "debit",
+      "title": "Completed: perfume video correction",
+      "client": "Naveen bro",
+      "clientId": 4,
+      "amount": 100,
+      "date": "2026-12-18T12:50:46.890Z"
     }
   ],
   "nextClientId": 6,
-  "nextProjectId": 113
+  "nextProjectId": 115
 }
