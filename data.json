@@ -48,6 +48,17 @@
       "createdAt": "2026-08-01T07:43:42.854Z"
     },
     {
+      "id": 112,
+      "clientId": 5,
+      "title": "₹18K முதல் ₹45K வரை! இந்த 8 MOBILES எல்லாம் ABSOLUTE BEAST!",
+      "description": "infographic and meme editing",
+      "receivedDate": "2026-12-09",
+      "deadline": "2026-12-11",
+      "charge": 900,
+      "status": "completed",
+      "createdAt": "2026-12-18T12:48:31.274Z"
+    },
+    {
       "id": 111,
       "clientId": 5,
       "title": "new vid",
@@ -2286,8 +2297,16 @@
       "clientId": 5,
       "amount": 700,
       "date": "2026-12-07T17:33:57.400Z"
+    },
+    {
+      "type": "debit",
+      "title": "Completed: ₹18K முதல் ₹45K வரை! இந்த 8 MOBILES எல்லாம் ABSOLUTE BEAST!",
+      "client": "tech ghost tamil",
+      "clientId": 5,
+      "amount": 900,
+      "date": "2026-12-18T12:48:31.274Z"
     }
   ],
   "nextClientId": 6,
-  "nextProjectId": 112
+  "nextProjectId": 113
 }
