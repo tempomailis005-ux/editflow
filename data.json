@@ -48,6 +48,28 @@
       "createdAt": "2026-08-01T07:43:42.854Z"
     },
     {
+      "id": 116,
+      "clientId": 5,
+      "title": "worst mobiles",
+      "description": "infographic + meme editing",
+      "receivedDate": "2026-12-21",
+      "deadline": "2026-12-23",
+      "charge": 900,
+      "status": "completed",
+      "createdAt": "2026-12-23T15:59:15.508Z"
+    },
+    {
+      "id": 115,
+      "clientId": 5,
+      "title": "₹15K–₹50K Tablets!",
+      "description": "infographic + meme editing",
+      "receivedDate": "2026-12-17",
+      "deadline": "2026-12-19",
+      "charge": 800,
+      "status": "completed",
+      "createdAt": "2026-12-23T15:57:10.757Z"
+    },
+    {
       "id": 114,
       "clientId": 4,
       "title": "perfume video correction",
@@ -2343,8 +2365,24 @@
       "clientId": 4,
       "amount": 100,
       "date": "2026-12-18T12:50:46.890Z"
+    },
+    {
+      "type": "debit",
+      "title": "Completed: ₹15K–₹50K Tablets!",
+      "client": "tech ghost tamil",
+      "clientId": 5,
+      "amount": 800,
+      "date": "2026-12-23T15:57:10.757Z"
+    },
+    {
+      "type": "debit",
+      "title": "Completed: worst mobiles",
+      "client": "tech ghost tamil",
+      "clientId": 5,
+      "amount": 900,
+      "date": "2026-12-23T15:59:15.508Z"
     }
   ],
   "nextClientId": 6,
-  "nextProjectId": 115
+  "nextProjectId": 117
 }
