@@ -48,6 +48,17 @@
       "createdAt": "2026-08-01T07:43:42.854Z"
     },
     {
+      "id": 117,
+      "clientId": 5,
+      "title": "14k to 18k",
+      "description": "infographic editing",
+      "receivedDate": "2026-12-24",
+      "deadline": "2026-12-26",
+      "charge": 700,
+      "status": "completed",
+      "createdAt": "2026-12-26T15:36:24.592Z"
+    },
+    {
       "id": 116,
       "clientId": 5,
       "title": "worst mobiles",
@@ -2381,8 +2392,16 @@
       "clientId": 5,
       "amount": 900,
       "date": "2026-12-23T15:59:15.508Z"
+    },
+    {
+      "type": "debit",
+      "title": "Completed: 14k to 18k",
+      "client": "tech ghost tamil",
+      "clientId": 5,
+      "amount": 700,
+      "date": "2026-12-26T15:36:24.592Z"
     }
   ],
   "nextClientId": 6,
-  "nextProjectId": 117
+  "nextProjectId": 118
 }
