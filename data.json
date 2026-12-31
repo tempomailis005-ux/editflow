@@ -48,6 +48,28 @@
       "createdAt": "2026-08-01T07:43:42.854Z"
     },
     {
+      "id": 119,
+      "clientId": 4,
+      "title": "diamond video",
+      "description": "infographic editing",
+      "receivedDate": "2026-12-27",
+      "deadline": "2026-12-31",
+      "charge": 350,
+      "status": "completed",
+      "createdAt": "2026-12-31T08:06:28.927Z"
+    },
+    {
+      "id": 118,
+      "clientId": 5,
+      "title": "VIVO Mobile வாங்க போறீங்களா? Watch This Before You Buy!",
+      "description": "infographic + meme editing",
+      "receivedDate": "2026-12-28",
+      "deadline": "2026-12-31",
+      "charge": 900,
+      "status": "completed",
+      "createdAt": "2026-12-31T08:05:06.120Z"
+    },
+    {
       "id": 117,
       "clientId": 5,
       "title": "14k to 18k",
@@ -2400,8 +2422,24 @@
       "clientId": 5,
       "amount": 700,
       "date": "2026-12-26T15:36:24.592Z"
+    },
+    {
+      "type": "debit",
+      "title": "Completed: VIVO Mobile வாங்க போறீங்களா? Watch This Before You Buy!",
+      "client": "tech ghost tamil",
+      "clientId": 5,
+      "amount": 900,
+      "date": "2026-12-31T08:05:06.120Z"
+    },
+    {
+      "type": "debit",
+      "title": "Completed: diamond video",
+      "client": "Naveen bro",
+      "clientId": 4,
+      "amount": 350,
+      "date": "2026-12-31T08:06:28.927Z"
     }
   ],
   "nextClientId": 6,
-  "nextProjectId": 118
+  "nextProjectId": 120
 }
